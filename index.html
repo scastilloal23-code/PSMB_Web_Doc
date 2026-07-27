@@ -1,18 +1,22 @@
 <!doctype html>
-
 <html lang="es">
 
-
-
-
+<head>
 
 <script type="text/x-mathjax-config">
-
 MathJax.Hub.Config({
 
     tex2jax: {
-        inlineMath: [['\\(','\\)']],
-        displayMath: [['\\[','\\]']]
+        inlineMath: [['\\(','\\)'], ['$','$']],
+        displayMath: [['\\[','\\]'], ['$$','$$']],
+        processEscapes: true
+    },
+
+    TeX: {
+        equationNumbers: {
+            autoNumber: "AMS",
+            useLabelIds: true
+        }
     },
 
     SVG: {
@@ -23,7 +27,6 @@ MathJax.Hub.Config({
     }
 
 });
-
 </script>
 
 <script type="text/javascript"
@@ -35,7 +38,6 @@ src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-
 
 
 
-<head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -174,7 +176,7 @@ src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-
     }
 
     figure img {
-        width: 100%;
+        width: 86%;
         height: auto;
         max-width: 1000px;
         border: none;
@@ -366,7 +368,6 @@ src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-
 </style>
 
 </head>
-
 <body>
 
 <!-- BARRA LATERAL -->
@@ -383,8 +384,8 @@ src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-
         <li><a href="#seccion-ML">Masa de leptoquarks (ML)</a></li>
         <li><a href="#seccion-MBM">Masa del bosón de mezcla (MBM)</a></li>
         <li><a href="#seccion-ERS">Escala de ruptura de simetría (ERS)</a></li>
-        <li><a href="#seccion-MN">Masa de neutrinos (MN)</a></li>
         <li><a href="#seccion-MBE">Masa de bosones escalares (MBE)</a></li>
+        <li><a href="#seccion-MN">Masa de neutrinos (MN)</a></li>
         <li><a href="#seccion-MBV">Masa de bosones vectoriales (MBV)</a></li>
     </ul>
 
@@ -425,7 +426,8 @@ src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-
     <h2>Descarga y documentación</h2>
 
     <p>
-        La versión actual de <strong>PSMB</strong> puede descargarse junto con la documentación oficial del proyecto.
+        La versión actual de <strong>PSMB</strong> puede descargarse junto con
+         la documentación oficial del proyecto.
     </p>
 
     <p>
@@ -501,8 +503,8 @@ y la generación de términos de masa para fermiones a través de
 Acoplamientos de Yukawa. El potencial considerado es:
 </p>
 
-<div class="math-display">
-\[
+<div class="math-display" id="ec-uno">
+\begin{equation}
 \begin{aligned}
 V(L,R)=&
 -2\mu_L^2L_{i\alpha}L^{i\alpha}
@@ -525,18 +527,20 @@ R_j^{\,\beta}
 +\mathrm{h.c.}
 \right)
 \end{aligned}
-\]
+\label{uno}
+\end{equation}
 </div>
 
 <p>
 Consideremos \(L\) y \(R\) como una 8-tupla, \(L^{i\alpha}\) y 
 \(R^{i\alpha}\), con \(i=1,2\) y \(\alpha=1,2,3,4\) índices para 
-\(SU(2)_R\) y \(SU(4)\), respectivamente. Worah introduce dos bosones
+\(SU(2)_R\) y \(SU(4)\), respectivamente. M.P. Worah introduce dos bosones
 de Higgs, los diestros, en la representación \((4,1,2)\):
 </p>
 
-<div class="math-display">
-\[
+<div class="math-display" id="ec-dos">
+\begin{equation}
+\begin{aligned}
 R^{i\alpha}=
 \left(
 \begin{array}{cc}
@@ -552,7 +556,9 @@ R_{41} & R_{42}
 R_{i\alpha}
 =
 \left(R^{i\alpha}\right)^*
-\]
+\end{aligned}
+\label{dos}
+\end{equation}
 </div>
 
 <p>
@@ -593,8 +599,8 @@ transpuesto de \(R^{i\alpha}\). El potencial que corresponde a la
 ruptura de la primera simetría es
 </p>
 
-<div class="math-display">
-\[
+<div class="math-display" id="ec-tres">
+\begin{equation}
 \begin{aligned}
 V(R)=&
 -2\mu_R^2R_{i\alpha}R^{i\alpha}
@@ -604,7 +610,8 @@ V(R)=&
 R_{i\alpha}R^{j\alpha}
 R^{i\beta}R_{j\beta}
 \end{aligned}
-\]
+\label{tres}
+\end{equation}
 </div>
 
 <p>
@@ -621,21 +628,25 @@ es hermitiana, es diagonalizable:
 1 si \(\alpha=\sigma\) y 0 en otro caso. Y se puede escribir como
 </p>
 
-<div class="math-display">
-\[
+<div class="math-display" id="ec-cuatro">
+\begin{equation}
+\begin{aligned}
 V(Y)=
 -2\mu_R^2Y_\alpha^\alpha
 +\lambda_{R1}(Y_\alpha^\alpha)^2
 +\lambda_{R2}Y_\alpha^\beta Y_\beta^\alpha
-\]
+\end{aligned}
+\label{cuatro}
+\end{equation}
 </div>
 
 <p>
 o equivalentemente
 </p>
 
-<div class="math-display">
-\[
+<div class="math-display" id="ec-cinco">
+\begin{equation}
+\begin{aligned}
 V(v_\alpha)=
 -2\mu_R^2\sum_\alpha v_\alpha
 +\lambda_{R1}
@@ -644,7 +655,9 @@ V(v_\alpha)=
 \right)^2
 +\lambda_{R2}
 \sum_\alpha v_\alpha^2
-\]
+\end{aligned}
+\label{cinco}
+\end{equation}
 </div>
 
 <p>
@@ -680,8 +693,9 @@ v=v_1=v_2=v_3=v_4=
 En este caso se reduce a:
 </p>
 
-<div class="math-display">
-\[
+<div class="math-display" id="ec-seis">
+\begin{equation}
+\begin{aligned}
 V_{SG}(v)=
 -8\mu_R^2v
 +
@@ -689,8 +703,59 @@ V_{SG}(v)=
 4\lambda_{R1}
 +\lambda_{R2}
 \right)v^2
-\]
+\end{aligned}
+\label{seis}
+\end{equation}
 </div>
+
+
+
+
+
+
+<p>
+La <a href="#fig-uno">Figura 1</a> muestra el potencial de Higgs evaluado bajo la condición
+\(v_1=v_2=v_3=v_4=v_\alpha\), es decir, considerando que las cuatro
+componentes del campo adquieren el mismo valor esperado de vacío (VEV).
+Aunque el potencial presenta un mínimo para un valor distinto de cero de
+\(v_\alpha\), esta configuración no representa una ruptura espontánea de la
+simetría. La existencia de un mínimo no nulo únicamente indica que el sistema
+prefiere un estado de menor energía diferente del origen, pero no implica por
+sí misma que la simetría del potencial haya sido rota.
+</p>
+
+    <figure class="figure-collapsible" id="fig-uno">
+        <img src="7.1 Higgs.png" alt="Potencial de Higgs en el modelo de Pati-Salam">
+        <figcaption><strong>Figura 1.-</strong> Potencial de Higgs en el modelo de Pati-Salam.</figcaption>
+    </figure>
+
+<p>
+En este caso, el vacío conserva la misma estructura simétrica que el potencial,
+ya que ninguna de las cuatro componentes del multiplete es distinguida respecto
+de las demás. El estado de vacío permanece orientado en la dirección
+\((v_\alpha,v_\alpha,v_\alpha,v_\alpha)\), por lo que todas las componentes
+continúan siendo equivalentes y el vacío mantiene las simetrías originales del
+modelo. En consecuencia, esta gráfica únicamente ilustra la existencia de un
+mínimo estable del potencial, pero no una ruptura espontánea de la simetría.
+</p>
+
+<p>
+Para que ocurra una ruptura espontánea de la simetría, es necesario que el
+estado de vacío seleccione una dirección particular en el espacio interno del
+multiplete, de manera que deje de ser invariante bajo todas las
+transformaciones del grupo de simetría. En el modelo propuesto, esto se
+consigue mediante la incorporación del potencial de control, el cual modifica
+la energía asociada a la cuarta componente del campo y desplaza el mínimo hacia
+una configuración del tipo \((v,v,v,v_x)\), con \(v_x\neq v\). Como
+consecuencia, la cuarta componente deja de ser equivalente a las tres
+primeras, el vacío adquiere una dirección privilegiada y se produce la ruptura
+espontánea de la simetría
+\(SU(4)\times SU(2)_L\times SU(2)_R\).
+</p>
+
+
+
+
 
 
     <hr>
@@ -712,20 +777,176 @@ Esta modificación puede conducir a nuevas dinámicas y a la aparición
 de fenómenos físicos.
 </p>
 
-<div class="math-display">
-\[
+<div class="math-display" id="ec-siete">
+\begin{equation}
+\begin{aligned}
 V = V_{SG} + V_c
-\]
+\end{aligned}
+\label{siete}
+\end{equation}
 </div>
 
 <p>
-Aquí, \(V_{SG}\) representa el potencial que se origina en el grupo 
+<a href="#ec-siete">Aquí</a>, \(V_{SG}\) representa el potencial que se origina en el grupo 
 de simetría del modelo propuesto, en este caso el modelo de 
 Pati-Salam; y \(V_C\) es el potencial de control que proponemos para
 inducir la ruptura de simetría. Para \(V(v_\alpha)\) proponemos un 
 término cuadrático \((\lambda_3 v_4^2)\) como potencial de control 
 para el potencial de Higgs, lo que lleva a la ruptura de la simetría.
 </p>
+
+
+
+
+
+
+
+<p>
+La <a href="#fig-dos">Figura 2</a> muestra el efecto de ruptura espontanea de la simetría con el potencial 
+de control: modificar la estructura del vacío para que la configuración simétrica
+</p>
+
+<div class="math-display">
+\[
+R_0=\mathrm{diag}(v,v,v,v)
+\]
+</div>
+
+<p>
+deje de ser el mínimo absoluto y sea reemplazada por una configuración con
+</p>
+
+
+
+
+
+<div class="math-display">
+\[
+R_0=\mathrm{diag}(v,v,v,v_x),
+\qquad
+v_x\neq v.
+\]
+</div>
+
+<p>
+El potencial original del sector escalar posee una estructura altamente simétrica 
+bajo las transformaciones del grupo \(SU(4)\). En consecuencia, las cuatro componentes 
+diagonales del valor esperado de vacío (VEV) son equivalentes y el mínimo del 
+potencial se localiza en una dirección simétrica del espacio de campos.
+Sin embargo, al incorporar el potencial de control proporcional a \((\lambda_{R3})\), 
+se introduce un término que distingue explícitamente a la cuarta componente del multiplete
+ escalar respecto de las tres primeras. Como resultado, la superficie del potencial se 
+deforma y el mínimo deja de encontrarse en la configuración simétrica
+</p>
+
+<div class="math-display">
+\[
+v_1=v_2=v_3=v_4
+\]
+</div>
+
+
+
+    <figure class="figure-collapsible" id="fig-dos">
+        <img src="7.2 NewHiggs.png" alt="Potencial de Higgs modificado">
+        <figcaption><strong>Figura 2.-</strong> Potencial de Higgs modificado.</figcaption>
+    </figure>
+
+
+
+<p>
+La <a href="#fig-dos">Figura 2</a> muestra esta deformación del potencial \(V(v_i,v_x)\). Se observa 
+que la superficie presenta un valle cuyo punto más profundo corresponde al punto
+ señalado en rojo. En dicho punto el gradiente del potencial se anula,
+</p>
+
+<div class="math-display">
+\[
+\frac{\partial V}{\partial v}=0,
+\qquad
+\frac{\partial V}{\partial v_x}=0,
+\]
+</div>
+
+<p>
+y la matriz Hessiana es positiva definida, por lo que la configuración 
+constituye un mínimo local estable.
+Debido a que las coordenadas del mínimo satisfacen
+</p>
+
+<div class="math-display">
+\[
+v_x\neq v,
+\]
+</div>
+
+<p>
+el estado de menor energía del sistema ya no respeta la simetría completa del
+ potencial original. El vacío selecciona espontáneamente una dirección 
+privilegiada en el espacio interno del grupo \(SU(4)\), produciendo la 
+ruptura espontánea de simetría
+</p>
+
+<div class="math-display">
+\[
+SU(4)\rightarrow SU(3)_C\times U(1)_{B-L}.
+\]
+</div>
+
+<p>
+Desde un punto de vista geométrico, el potencial de control inclina la 
+superficie de energía de modo que el sistema evoluciona naturalmente hacia 
+el fondo del valle mostrado en la <a href="#fig-dos">figura</a>. Una vez alcanzado ese mínimo, 
+cualquier fluctuación alrededor del mismo incrementa la energía potencial, 
+por lo que la configuración con <span class="math-inline">\(v_x\neq v\)</span>
+ resulta estable. Esta diferencia entre las tres primeras componentes y la 
+cuarta es precisamente la responsable de la generación de masas distintas 
+para los bosones gauge asociados a los generadores rotos y de la aparición 
+de los bosones de Nambu-Goldstone correspondientes.
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
     <hr>
 
@@ -736,13 +957,16 @@ Con el Potencial de Higgs modificado, obtenemos:
 </p>
 
 <div class="math-display">
-\[
+\begin{equation}
+\begin{aligned}
 v=v_1=v_2=v_3=
 \frac{\mu_R^2}
 {3\lambda_{R1}+\lambda_{R2}
 +\frac{\lambda_{R1}\lambda_{R2}}
 {\lambda_{R1}+\lambda_{R3}}}
-\]
+\end{aligned}
+\label{ocho}
+\end{equation}
 </div>
 
 <p>
@@ -750,7 +974,8 @@ y
 </p>
 
 <div class="math-display">
-\[
+\begin{equation}
+\begin{aligned}
 v_x=v_4=
 \frac{\lambda_{R2}}
 {\lambda_{R2}+\lambda_{R3}}
@@ -759,7 +984,9 @@ v_x=v_4=
 {3\lambda_{R1}+\lambda_{R2}
 +\frac{\lambda_{R1}\lambda_{R2}}
 {\lambda_{R1}+\lambda_{R3}}}
-\]
+\end{aligned}
+\label{nueve}
+\end{equation}
 </div>
 
 <p>
@@ -786,57 +1013,692 @@ las interacciones de quarks y leptones, así como en la generación
 de nuevas partículas.
 </p>
 
+
+
+
+
+<p>
+Las gráficas <a href="#fig-tres">3</a> y <a href="#fig-cuatro">4</a> muestran cómo cambia la estructura del vacío del campo escalar
+\(R\) cuando se modifican los parámetros \(\lambda_{R2}\) y
+\(\lambda_{R3}\) del potencial. En este modelo se considera una configuración
+de vacío de la forma \((v,v,v,v_x)\), donde las tres primeras componentes
+tienen el mismo valor esperado en el vacío \(v\), mientras que la cuarta
+componente adquiere un valor potencialmente distinto \(v_x\). La diferencia
+entre \(v\) y \(v_x\) es precisamente la que permite distinguir la dirección
+leptónica de las tres direcciones asociadas al color dentro de \(SU(4)\),
+dando lugar a la ruptura espontánea de la simetría.
+</p>
+
+
+
+
+    <figure class="figure-collapsible" id="fig-tres">
+        <img src="7.3 vev1.png" alt="v y vx como función de lambda_R2">
+        <figcaption><strong>Figura 3.-</strong> \(v\) y \(v_x\) como función de \(\lambda_{R2}\).</figcaption>
+    </figure>
+
+
+
+
+<p>
+En la <a href="#fig-tres">Figura 3</a> se mantiene fijo \(\lambda_{R2}=0.129\) y se estudia el efecto de
+incrementar \(\lambda_{R3}\). Puede observarse que, cuando
+\(\lambda_{R3}=0\), las cuatro componentes del vacío son iguales, es decir,
+\(v=v_x\). Esto corresponde a una situación completamente simétrica en la que
+el potencial no distingue ninguna dirección particular dentro del espacio
+interno del grupo. Sin embargo, conforme aumenta \(\lambda_{R3}\), la cuarta
+componente \(v_x\) disminuye de manera continua, mientras que las tres primeras
+componentes, representadas por \(v\), aumentan ligeramente. Esto indica que el
+término de control asociado a \(\lambda_{R3}\) favorece energéticamente
+configuraciones en las que la cuarta dirección adquiere un valor menor que las
+demás.
+</p>
+
+
+
+
+<p>
+Desde el punto de vista físico, el parámetro 
+<span class="math-inline">\(\lambda_{R3}\)</span> actúa como un mecanismo 
+que rompe la degeneración del vacío. Al penalizar la cuarta componente, 
+obliga al mínimo del potencial a desplazarse desde la configuración simétrica
+ <span class="math-inline">\((v,v,v,v)\)</span> hacia una configuración anisótropa
+ <span class="math-inline">\((v,v,v,v_x)\)</span> con
+ <span class="math-inline">\(v_x&lt;v\)</span>. En consecuencia, la diferencia entre
+ ambas magnitudes aumenta conforme crece <span class="math-inline">\(\lambda_{R3}\)</span>
+, lo que puede interpretarse como un incremento en la intensidad de la ruptura de la 
+simetría <span class="math-inline">\(SU(4)\)</span>. Dicho de otra forma,
+ <span class="math-inline">\(\lambda_{R3}\)</span> funciona como un parámetro 
+de control que selecciona una dirección privilegiada en el espacio interno y genera
+ la separación entre las componentes asociadas a quarks y leptones.
+</p>
+
+
+    <figure class="figure-collapsible" id="fig-cuatro">
+        <img src="7.4 vev2.png" alt="v y vx como función de lambda_R3">
+        <figcaption><strong>Figura 4.-</strong> \(v\) y \(v_x\) como función de \(\lambda_{R3}\).</figcaption>
+    </figure>
+
+
+
+<p>
+La gráfica <a href="#fig-cuatro">4</a> analiza el comportamiento opuesto. En este caso 
+se mantiene fijo <span class="math-inline">\(\lambda_{R3}=0.129\)</span> y se 
+incrementa <span class="math-inline">\(\lambda_{R2}\)</span>. Se observa que para 
+valores pequeños de <span class="math-inline">\(\lambda_{R2}\)</span>, la diferencia 
+entre <span class="math-inline">\(v\)</span> y <span class="math-inline">\(v_x\)</span>
+ es considerable: las tres primeras componentes presentan valores grandes, mientras
+ que la cuarta componente permanece muy suprimida. Sin embargo, al aumentar
+ <span class="math-inline">\(\lambda_{R2}\)</span>, el valor de
+ <span class="math-inline">\(v\)</span> disminuye gradualmente y
+ <span class="math-inline">\(v_x\)</span> aumenta, acercándose ambos 
+entre sí. Esto indica que el término proporcional a
+ <span class="math-inline">\(\lambda_{R2}\)</span> tiende a reducir la separación
+ introducida por el potencial de control.
+</p>
+
+<p>
+Matemáticamente, el término asociado a <span class="math-inline">\(\lambda_{R2}\)</span> 
+mezcla las distintas componentes del campo y favorece configuraciones más homogéneas. Por
+ ello, conforme aumenta su valor, el sistema intenta restaurar parcialmente la simetría entre
+ las cuatro direcciones del espacio interno. Aunque la ruptura inducida por
+ <span class="math-inline">\(\lambda_{R3}\)</span> sigue presente, la acción de
+ <span class="math-inline">\(\lambda_{R2}\)</span> reduce la diferencia entre
+ <span class="math-inline">\(v\)</span> y <span class="math-inline">\(v_x\)</span>, desplazando 
+el mínimo del potencial hacia configuraciones más cercanas a la solución simétrica original.
+</p>
+
+<p>
+En conjunto, ambas gráficas revelan una competencia entre dos efectos físicos distintos. El 
+parámetro <span class="math-inline">\(\lambda_{R3}\)</span> impulsa la separación entre las 
+componentes del vacío y fortalece la ruptura de la simetría, mientras que
+ <span class="math-inline">\(\lambda_{R2}\)</span> favorece configuraciones más uniformes y 
+tiende a disminuir dicha separación. Como resultado, la magnitud de la ruptura espontánea 
+puede controlarse ajustando ambos parámetros. Este comportamiento constituye una evidencia 
+clara de que el potencial de control propuesto permite generar de manera continua una familia
+ de vacíos que interpolan entre una configuración completamente simétrica y otra en la que la
+ cuarta dirección queda diferenciada, reproduciendo así el patrón de ruptura deseado del
+ modelo de Pati-Salam.
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     <hr>
 
     <h2 id="seccion-ML">Masa de leptoquarks (ML)</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <p>
+        Los bosones de Nambu-Goldstone son excitaciones sin masa que surgen 
+de la ruptura espontánea de simetrías continuas globales en teorías 
+cuánticas de campos. Este fenómeno fue formalizado por primera vez en 1962 
+por Goldstone, Salam y Weinberg, quienes demostraron que por cada generador 
+de simetría roto debe existir un bosón de Nambu-Goldstone masivo. La matriz 
+de masas se establece mediante la forma de la lagrangiana después de la 
+ruptura espontánea de simetría. La matriz de masas se obtiene a partir de 
+los términos cuadráticos en la lagrangiana, los cuales resultan de expandir 
+el potencial de Higgs y los términos cinéticos alrededor del VEV. En el caso 
+de múltiples campos de Higgs, la matriz de masas puede ser una matriz 
+\(n \times n\) que puede diagonalizarse para obtener las masas físicas de 
+los bosones de Higgs. El término cinético del campo de Higgs es:
+    </p>
+
+    <div class="math-display">
+        \[
+        \mathcal{L}_{\text{kinetic}}
+        =
+        \text{Tr}\left[(D_\mu R)^\dagger (D^\mu R)\right]
+        \]
+    </div>
+
+    <p>
+        donde el derivado covariante es:
+    </p>
+
+    <div class="math-display">
+        \[
+        D_\mu R
+        =
+        \partial_\mu R
+        -
+        i g_A A_\mu^A T^A R
+        \]
+    </div>
+
+    <p>
+        Sustituyendo el VEV \(R_0\) y expandiendo, el término relevante para las masas de
+ los bosones gauge es:
+    </p>
+
+    <div class="math-display">
+        \[
+        \mathcal{L}_{\text{mass}}
+        =
+        g_A^2\,
+        \text{Tr}\left[(T^A R_0)^\dagger (T^B R_0)\right]
+        A_\mu^A A^{\mu,B}
+        \]
+    </div>
+
+    <p>
+        La matriz de masas \(M_{AB}\) se define como:
+    </p>
+
+    <div class="math-display">
+        \[
+        M_{AB}
+        =
+        g_A^2\,
+        \text{Tr}\left[(T^A R_0)^\dagger (T^B R_0)\right]
+        \]
+    </div>
+
+    <p>
+        El VEV del campo de Higgs \(R_0\) es:
+    </p>
+
+    <div class="math-display">
+        \[
+        R_0
+        =
+        \text{diag}(v,\,v,\,v,\,v_x)
+        \]
+    </div>
+
+    <p>
+        Este VEV preserva la simetría
+        \(SU(3)_C \times U(1)_{B-L}\),
+        pero rompe
+        \(SU(4)\rightarrow SU(3)_C \times U(1)_{B-L}\).
+        Los generadores de \(SU(4)\) interactúan de manera distinta con los componentes
+ del VEV, lo cual determina las masas de los bosones gauge. Los \(15\) generadores de
+ \(SU(4)\) pueden clasificarse como:
+        \(8\) generadores de
+        \(SU(3)_C\)
+        (\(T^a,\;a=1,\dots,8\));
+        \(1\) generador asociado con el
+        \(U(1)_{B-L}\)
+        (\(T^{15}\));
+        y \(6\) generadores que conectan
+        \(SU(3)_C\)
+        con la dirección
+        \(v_x\).
+    </p>
+
+
+
+
+ 
+
+
+
+    <p>
+        Las figuras <a href="#fig-cinco">5</a> y <a href="#fig-seis">6</a> muestran la dependencia de las masas de los bosones gauge
+        \(m_1\) y \(m_2\) respecto a los parámetros \(\lambda_{R2}\) y
+        \(\lambda_{R3}\), que controlan la estructura del potencial escalar y,
+        en consecuencia, el patrón de ruptura espontánea de la simetría.
+        En ambos casos se observa que, para valores pequeños del parámetro de
+        acoplamiento, las dos masas son prácticamente degeneradas, lo que refleja
+        que los valores esperados del vacío permanecen cercanos entre sí.
+        Sin embargo, conforme aumenta el valor de \(\lambda_{R2}\) o
+        \(\lambda_{R3}\), la degeneración se rompe progresivamente y las masas
+        comienzan a separarse: una de ellas aumenta mientras que la otra disminuye.
+        Este comportamiento es consecuencia directa de la diferencia creciente entre
+        los valores esperados del vacío \(v\) y \(v_x\), ya que el potencial favorece
+        una ruptura de simetría en la que la cuarta componente del multiplete adquiere
+        un valor distinto al de las tres primeras.
+    </p>
+
+
+
+    <figure class="figure-collapsible" id="fig-cinco">
+        <img src="m en funcion de lambdaR2.png" alt="Masa de leptoquarks en función de lambdaR2">
+        <figcaption><strong>Figura 5.-</strong> \(v\) y \(v_x\) como función de \(\lambda_{R3}\).</figcaption>
+    </figure>
+
+
+
+
+
+    <figure class="figure-collapsible" id="fig-seis">
+        <img src="m en funcion de lambdaR3.png" alt="Masa de leptoquarks en función de lambdaR3">
+        <figcaption><strong>Figura 6.-</strong> \(v\) y \(v_x\) como función de \(\lambda_{R3}\).</figcaption>
+    </figure>
+
+
+
+    <p>
+        Matemáticamente, esta separación proviene del término
+        \(\sqrt{v^{4}-v_{x}^{4}}\) presente en los autovalores de la matriz de
+        masas de los bosones gauge, el cual incrementa conforme aumenta la
+        diferencia entre ambos VEV. En consecuencia, el autovalor asociado al
+        signo positivo se desplaza hacia valores mayores, mientras que el
+        correspondiente al signo negativo disminuye, dando lugar al
+        desdoblamiento del espectro de masas. No obstante, en el intervalo
+        analizado ninguna de las masas se anula, lo que indica que todos los
+        bosones gauge involucrados permanecen masivos y que el mecanismo de
+        ruptura espontánea de la simetría continúa siendo consistente.
+        En conjunto, las gráficas muestran que los parámetros
+        \(\lambda_{R2}\) y \(\lambda_{R3}\) actúan como parámetros de control
+        del espectro de masas gauge, permitiendo modificar la jerarquía entre
+        los estados físicos sin alterar la naturaleza del mecanismo de ruptura
+        de simetría.
+    </p>
+
+
+
+
+
+
+
+
+
+
 
     <hr>
 
     <h2 id="seccion-MBM">Masa del bosón de mezcla (MBM)</h2>
 
+
+
+
+    <p>
+        El generador asociado a \(U(1)_{B-L}\) es proporcional a la matriz diagonal:
+    </p>
+
+    <div class="math-display">
+        \[
+        T^{15}
+        =
+        \frac{\sqrt{6}}{12}\,
+        \mathrm{diag}(1,1,1,-3)
+        \]
+    </div>
+
+    <p>
+        Por lo tanto, la contribución a \(M_{15,15}\) es:
+    </p>
+
+    <div class="math-display">
+        \[
+        M_{15,15}
+        =
+        g_A^2\,
+        \mathrm{Tr}\left[
+        (T^{15}R_0)^\dagger
+        (T^{15}R_0)
+        \right].
+        \]
+    </div>
+
+    <p>
+        Desarrollando:
+    </p>
+
+    <div class="math-display">
+        \[
+        T^{15}R_0
+        =
+        \frac{\sqrt{6}}{12}\,
+        \mathrm{diag}(v,v,v,-3v_x)
+        \]
+    </div>
+
+    <p>
+        y calculando la traza:
+    </p>
+
+    <div class="math-display">
+        \begin{equation}
+        \begin{aligned}
+        M_{15,15}
+        =
+        g_A^2\,
+        \frac{1}{24}
+        \left(
+        3v^2+9v_x^2
+        \right)
+        \end{aligned}
+        \label{diez}
+        \end{equation}
+    </div>
+
+    <p>
+        La masa asociada al generador \(T^{15}\) es física porque corresponde al 
+bosón de gauge de \(U(1)_{B-L}\), que adquiere masa debido a la ruptura espontánea
+ de simetría inducida por el VEV.
+    </p>
+
+
+
+
+
+
+
+
+    <p>
+        En la <a href="#fig-siete">Figura 7</a> se observa que \(M_{15,15}\) disminuye a medida que aumenta
+ \(\lambda_{R2}\). Este comportamiento se explica porque el incremento de
+ \(\lambda_{R2}\) fortalece las interacciones cuárticas del potencial escalar, 
+lo que reduce la magnitud de los VEVs obtenidos al minimizar dicho potencial. Al 
+disminuir tanto \(v\) como \(v_x\), también disminuye la combinación
+ \(v^2+3v_x^2\), responsable de generar la masa del bosón gauge asociado al 
+generador \(T^{15}\).
+    </p>
+
+    <p>
+        La <a href="#fig-siete">gráfica</a> presenta dos regímenes claramente diferenciados. Para valores 
+pequeños de \(\lambda_{R2}\) la pendiente es pronunciada, indicando que pequeñas
+ variaciones del acoplamiento producen cambios importantes en la masa del bosón.
+ En esta región, el potencial es particularmente sensible a la competencia entre 
+el término cuadrático y las contribuciones cuárticas. Conforme \(\lambda_{R2}\) 
+aumenta, la pendiente se vuelve más suave y casi lineal, lo que indica que el 
+sistema entra en una región donde la dependencia de los VEVs con respecto a
+ \(\lambda_{R2}\) es menos intensa y la masa disminuye de forma aproximadamente uniforme.
+    </p>
+
+
+
+    <figure class="figure-collapsible" id="fig-siete">
+        <img src="MasaBosonMezcla2.png" alt="Masa del bosón de mezcla como función de lambdaR2">
+        <figcaption><strong>Figura 7.-</strong> \(v\) y \(v_x\) como función de \(\lambda_{R2}\).</figcaption>
+    </figure>
+
+
+
+
+    <p>
+        Para valores pequeños de \(\lambda_{R2}\) la pendiente es pronunciada, indicando
+ que pequeñas variaciones del acoplamiento producen cambios importantes en la masa del 
+bosón. En esta región, el potencial es particularmente sensible a la competencia entre 
+el término cuadrático y las contribuciones cuárticas. Conforme \(\lambda_{R2}\) aumenta,
+ la pendiente se vuelve más suave y casi lineal, lo que indica que el sistema entra en una
+ región donde la dependencia de los VEVs con respecto a \(\lambda_{R2}\) es menos intensa
+ y la masa disminuye de forma aproximadamente uniforme.
+    </p>
+
+    <p>
+        Desde el punto de vista físico, significa que valores mayores de
+ \(\lambda_{R2}\) desplazan la ruptura espontánea de simetría hacia una escala
+ de energía menor, reduciendo la masa del bosón gauge asociado a la dirección \(U(1)_{B-L}\).
+    </p>
+
+    <p>
+        La gráfica <a href="#fig-ocho">8</a> muestra un comportamiento similar, aunque con diferencias importantes.
+ También se observa una disminución monótona de \(M_{15,15}\) conforme aumenta
+ \(\lambda_{R3}\); sin embargo, la caída inicial es considerablemente más pronunciada 
+que en el caso de \(\lambda_{R2}\).
+    </p>
+
+
+
+
+    <figure class="figure-collapsible" id="fig-ocho">
+        <img src="MasaBosonMezcla1.png" alt="Masa del bosón de mezcla como función de lambdaR3">
+        <figcaption><strong>Figura 8.-</strong> \(v\) y \(v_x\) como función de \(\lambda_{R2}\).</figcaption>
+    </figure>
+
+
+
+    <p>
+        Esta mayor sensibilidad se debe a que \(\lambda_{R3}\) aparece directamente en el denominador
+ de las expresiones de \(v\) y \(v_x\), modificando de manera inmediata la posición del mínimo del 
+potencial. En consecuencia, incrementos pequeños de \(\lambda_{R3}\) producen reducciones significativas
+ en los VEVs y, por tanto, en la masa del bosón gauge.
+    </p>
+
+    <p>
+        A medida que \(\lambda_{R3}\) continúa aumentando, la curva comienza a aplanarse 
+hasta aproximarse a un comportamiento asintótico. Esto indica que el efecto de seguir 
+incrementando \(\lambda_{R3}\) se vuelve cada vez menor, ya que los VEVs alcanzan 
+valores relativamente estables y la contribución adicional del acoplamiento al potencial
+ resulta menos significativa.
+    </p>
+
+    <p>
+        La comparación de ambas curvas permite identificar que la masa \(M_{15,15}\) 
+es más sensible a variaciones de \(\lambda_{R3}\) que a cambios de \(\lambda_{R2}\). 
+Mientras que la dependencia respecto a \(\lambda_{R2}\) presenta una disminución más 
+gradual y cercana a un comportamiento lineal para valores intermedios y grandes, la 
+dependencia respecto a \(\lambda_{R3}\) exhibe una caída rápida para valores pequeños 
+del acoplamiento y posteriormente tiende a estabilizarse.
+    </p>
+
+    <p>
+        Esta diferencia refleja el papel distinto que desempeñan ambos parámetros 
+dentro del potencial escalar. Aunque los dos contribuyen a reducir la escala efectiva 
+de ruptura de simetría al disminuir los valores esperados en el vacío, \(\lambda_{R3}\)
+ ejerce un control más directo sobre la estructura del mínimo del potencial y, en 
+consecuencia, sobre la masa del bosón gauge asociado al generador \(T^{15}\).
+    </p>
+
+    <p>
+        En términos físicos, ambas gráficas muestran que el aumento de los acoplamientos 
+cuárticos tiende a suprimir la escala de masas del sector gauge derivada de la ruptura de 
+la simetría de Pati-Salam. Sin embargo, el parámetro \(\lambda_{R3}\) constituye el 
+mecanismo más eficiente para modificar dicha escala, mientras que \(\lambda_{R2}\) produce
+ una variación más moderada y progresiva.
+    </p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     <hr>
 
     <h2 id="seccion-ERS">Escala de ruptura de simetría (ERS)</h2>
 
+
+
 <p>
-En modelos que amplían el Modelo Estándar mediante la simetría 
-Pati-Salam (\(SU(2)_L \times SU(2)_R \times SU(4)_C\)) o cadenas de 
-ruptura que la incluyen (p. ej., PS → LR → SM), la "escala de 
-ruptura" se refiere a la energía a la que una etapa de la secuencia 
-de desdoblamiento de la simetría se rompe espontáneamente mediante 
-VEV de campos Higgs apropiados o por mecanismos análogos. Esta 
-escala marca el inicio de una nueva estructura gauge y, por tanto, 
-la transición entre regímenes de simetría. En términos operativos, 
-se asocia a la escala de VEV de los campos que realizan la ruptura 
-(por ejemplo, campos que rompen PS a LR o LR a SM) y a la energía 
-en la que aparecen o desaparecen mediadores gauge correspondientes. 
-Este concepto aparece de forma explícita en discusiones sobre 
-descomposición de PS hacia LR y luego hacia SM, donde la escala de 
-ruptura del PS y las escalas intermedias determinan cuándo se 
-aplica cada teoría. En este sentido, la escala de ruptura es 
-intrínsecamente dependiente del escenario de ruptura elegido y de 
-la estructura del UV completion (GUT/NCG, etc.).
+La masa asociada al generador <span class="math-inline">\(T^{15}\)</span> 
+puede utilizarse como un indicador efectivo de la escala de ruptura de 
+simetría, ya que se genera directamente a partir de los valores esperados 
+en el vacío (VEVs) responsables de la ruptura de la simetría de Pati-Salam. 
+Sin embargo, esta masa no debe identificarse con la propia escala de ruptura 
+de simetría. La escala fundamental está determinada por la estructura de los 
+VEVs, en particular por las combinaciones de 
+<span class="math-inline">\(v\)</span> y 
+<span class="math-inline">\(v_x\)</span>, mientras que la masa física del 
+bosón gauge también depende del acoplamiento gauge 
+<span class="math-inline">\(g_A\)</span>. En este caso,
+</p>
+
+<div class="math-display">
+\begin{equation}
+\begin{aligned}
+m_{15}=\sqrt{M_{15,15}}=\frac{g_A}{2\sqrt{2}}\sqrt{v^2+3v_x^2}.
+\end{aligned}
+\label{once}
+\end{equation}
+</div>
+
+<p>
+representa la escala de masa física del bosón gauge asociado a la dirección
+ <span class="math-inline">\(U(1)_{B-L}\)</span> y proporciona una 
+estimación de la escala de energía en la que los efectos de la ruptura de la 
+simetría de Pati-Salam pueden volverse relevantes. No obstante, la escala de 
+ruptura de simetría está más apropiadamente asociada con la combinación de 
+VEVs <span class="math-inline">\(\sqrt{v^2+3v_x^2}\)</span>, o, de manera 
+más general, con la magnitud característica de la configuración del vacío 
+<span class="math-inline">\((v,v,v,v_x)\)</span>.
+</p>
+
+
+
+
+
+
+<p>
+La <a href="#fig-nueve">figura 9</a> muestra la dependencia de la escala efectiva de ruptura de simetría,
+</p>
+
+<div class="math-display">
+$$
+v_R=\sqrt{v^2+3v_x^2},
+$$
+</div>
+
+<p>
+como función de los acoplamientos cuárticos <span class="math-inline">\(\lambda_{R2}\)</span>
+ y <span class="math-inline">\(\lambda_{R3}\)</span>, manteniendo fijo uno de ellos en
+ <span class="math-inline">\(\lambda=0.129\)</span>. Esta cantidad representa la magnitud
+ característica de la configuración del vacío responsable de la ruptura de la simetría de
+ Pati-Salam y constituye una medida natural de la escala en la que se generan las masas de
+ los bosones gauge asociados a la ruptura del grupo <span class="math-inline">\(SU(4)\)</span>.
+ En ambos casos se observa que la escala <span class="math-inline">\(v_R\)</span> disminuye al
+ aumentar el acoplamiento. Este comportamiento refleja el efecto de los términos cuárticos del
+ potencial escalar sobre la posición del mínimo. Conforme aumenta cualquiera de estos 
+acoplamientos, el potencial se vuelve más rígido alrededor del estado de vacío, restringiendo
+ el crecimiento de los valores esperados en el vacío <span class="math-inline">\(v\)</span> y
+ <span class="math-inline">\(v_x\)</span>. Como consecuencia, la magnitud global de la 
+configuración del vacío disminuye y, con ello, también la escala efectiva de ruptura de la simetría.
+</p>
+
+
+
+    <figure class="figure-collapsible" id="fig.nueve">
+        <img src="ERS.png" alt="Escala efectiva de ruptura de la simetría">
+        <figcaption><strong>Figura 9.-</strong><span class="math-inline"> \(v\)</span> y
+        <span class="math-inline">\(v_x\)</span> como función de
+        <span class="math-inline">\(\lambda_{R2}\)</span>.</figcaption>
+    </figure>
+
+
+<p>
+Cuando se mantiene fijo <span class="math-inline">\(\lambda_{R3}=0.129\)</span> y se 
+incrementa <span class="math-inline">\(\lambda_{R2}\)</span> (curva azul), la disminución
+ de <span class="math-inline">\(v_R\)</span> es relativamente gradual y casi lineal para
+ valores intermedios y grandes del acoplamiento. Esto indica que
+ <span class="math-inline">\(\lambda_{R2}\)</span> modifica simultáneamente los dos 
+valores esperados de vacío sin alterar significativamente su relación relativa. En 
+consecuencia, este parámetro actúa principalmente como un factor que controla la magnitud
+ global de la ruptura de simetría, produciendo una reducción de la escala característica del vacío.
 </p>
 
 <p>
-En el modelo de Pati-Salam, es la energía en la que se rompe 
-\(SU(2)_L \times SU(2)_R \times SU(4)_C\) a un subgrupo que avanza 
-hacia el LR o directamente hacia el SM, dependiendo de la ruta de 
-ruptura considerada. En muchos escenarios, \(M_{PS}\) se sitúa 
-entre \(10^5\) y \(10^{16}\) GeV, según la literatura de GUT con 
-PS intermedio y el contenido de Higgs elegido; en modelos con PS 
-como etapa intermedia, \(M_{PS}\) típicamente fija la base para la 
-unificación de couplings y para la aparición de nuevos bosones 
-gauge y scalars característicos de PS. Esta escala se determina 
-mediante análisis de RGEs y las condiciones de unificación, y puede 
-acotarse por límites fenomenológicos (protones, leptogénesis, etc.) 
-en ciertas construcciones, o por la necesidad de que aparezcan 
-señales a escalas accesibles (p. ej., LR a TeV) en otros escenarios.
+En contraste, al mantener fijo <span class="math-inline">\(\lambda_{R2}=0.129\)</span> y
+ variar <span class="math-inline">\(\lambda_{R3}\)</span> (curva naranja), la dependencia
+ resulta considerablemente más pronunciada para valores pequeños del acoplamiento. Este
+ comportamiento se debe a que <span class="math-inline">\(\lambda_{R3}\)</span> aparece
+ directamente en la expresión del VEV <span class="math-inline">\(v_x\)</span>,
 </p>
 
-    <hr>
+<div class="math-display">
+$$
+v_x=\frac{\lambda_{R2}}{\lambda_{R2}+\lambda_{R3}}v,
+$$
+</div>
 
-    <h2 id="seccion-MN">Masa de neutrinos (MN)</h2>
+<p>
+de manera que cuando <span class="math-inline">\(\lambda_{R3}\)</span> es pequeño se obtiene
+ <span class="math-inline">\(v_x\simeq v\)</span>, lo que maximiza la contribución del término
+ <span class="math-inline">\(3v_x^2\)</span> en la definición de
+ <span class="math-inline">\(v_R\)</span>. Por esta razón, la escala efectiva de ruptura 
+alcanza sus valores más elevados en la región de acoplamientos pequeños.
+</p>
+
+<p>
+A medida que <span class="math-inline">\(\lambda_{R3}\)</span> aumenta, el cociente
+ <span class="math-inline">\(\lambda_{R2}/(\lambda_{R2}+\lambda_{R3})\)</span> disminuye
+ rápidamente, suprimiendo el valor de <span class="math-inline">\(v_x\)</span>. Dado que
+ la contribución de este VEV aparece multiplicada por un factor de tres en la expresión
+ de <span class="math-inline">\(v_R\)</span>, la escala de ruptura presenta inicialmente
+ una disminución rápida. Sin embargo, una vez que <span class="math-inline">\(v_x\)</span>
+ se vuelve significativamente menor que <span class="math-inline">\(v\)</span>, la 
+contribución dominante proviene del primer término de la combinación
+ <span class="math-inline">\(\sqrt{v^2+3v_x^2}\)</span>, por lo que la curva comienza a 
+estabilizarse y el descenso se vuelve mucho más lento. Este comportamiento explica la forma 
+claramente no lineal observada en la curva naranja.
+</p>
+
+<p>
+Las dos curvas se intersectan aproximadamente alrededor de
+ <span class="math-inline">\(\lambda\simeq0.17\)</span>, donde ambas predicen prácticamente
+ la misma escala efectiva de ruptura. Este resultado muestra que diferentes combinaciones de
+ los parámetros del potencial pueden conducir a una misma magnitud característica del vacío.
+ En otras palabras, la escala de ruptura no determina de manera única los valores de los
+ acoplamientos cuárticos, sino que existe una correlación entre ellos que produce configuraciones
+ del vacío físicamente equivalentes desde el punto de vista de la ruptura de simetría.
+</p>
+
+<p>
+En conjunto, la figura pone de manifiesto que <span class="math-inline">\(\lambda_{R2}\)</span>
+ y <span class="math-inline">\(\lambda_{R3}\)</span> desempeñan papeles distintos en la 
+estructura del vacío. Mientras que <span class="math-inline">\(\lambda_{R2}\)</span> controla
+ principalmente la escala global de los valores esperados en el vacío,
+ <span class="math-inline">\(\lambda_{R3}\)</span> regula la diferencia entre
+ <span class="math-inline">\(v\)</span> y <span class="math-inline">\(v_x\)</span>, 
+afectando directamente la orientación del vacío en el espacio de campos. En consecuencia, 
+la escala efectiva de ruptura de la simetría resulta mucho más sensible a variaciones de
+ <span class="math-inline">\(\lambda_{R3}\)</span> cuando éste toma valores pequeños, mientras
+ que para valores grandes ambos parámetros producen variaciones comparables de
+ <span class="math-inline">\(v_R\)</span>. Este comportamiento confirma que la estructura del
+ potencial escalar ofrece suficiente flexibilidad para ajustar la escala de ruptura del modelo
+ de Pati-Salam mediante diferentes combinaciones de los acoplamientos cuárticos, sin modificar el
+ mecanismo de ruptura de simetría subyacente.
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
     <hr>
 
@@ -853,14 +1715,15 @@ potencial de control, ambos en la representación del campo de Higgs:
 </p>
 
 <div class="math-display">
-\[
+\begin{equation}
 \begin{aligned}
 V(R)=&-2\mu_R^{2}R_{i\alpha}R^{i\alpha}
 +\lambda_{R1}\left(R_{i\alpha}R^{i\alpha}\right)^2\\
 &+\lambda_{R2}R_{i\alpha}R^{j\alpha}R^{i\beta}R_{j\beta}
 +\lambda_{R3}R_{i4}R^{i4}
 \end{aligned}
-\]
+\label{doce}
+\end{equation}
 </div>
 
 <p>
@@ -1025,6 +1888,41 @@ simetría no da lugar a una nueva masa. La masa de Higgs
 \(m_{ii}\) para el valor estable de \(\lambda_{R3}=2.0\) es de 69.56 TeV.
 </p>
 
+
+
+
+    <figure class="figure-collapsible">
+        <img src="MasaBosonesEscalares1.png" alt="Masa de bosones escalares como función de lambdaR2">
+        <figcaption><strong>Figura 10.-</strong>
+        <span class="math-inline"> \(v\)</span> y
+        <span class="math-inline">\(v_x\)</span> como función de
+        <span class="math-inline">\(\lambda_{R2}\)</span>.</figcaption>
+    </figure>
+
+
+
+
+    <figure class="figure-collapsible">
+        <img src="MasaBosonesEscalares2.png" alt="Masa de bosones escalares como función de lambdaR2">
+        <figcaption><strong>Figura 11.-</strong>
+        <span class="math-inline"> \(v\)</span> y
+        <span class="math-inline">\(v_x\)</span> como función de
+        <span class="math-inline">\(\lambda_{R2}\)</span>.</figcaption>
+    </figure>
+ 
+
+
+
+
+
+
+    <hr>
+
+    <h2 id="seccion-MN">Masa de neutrinos (MN)</h2>
+
+
+
+
     <hr>
 
     <h2 id="seccion-MBV">Masa de bosones vectoriales (MBV)</h2>
@@ -1127,7 +2025,7 @@ Este VEV preserva la simetría \(SU(3)_C \times U(1)_{B-L}\), pero
 rompe \(SU(4)\rightarrow SU(3)_C \times U(1)_{B-L}\). Los 
 generadores de \(SU(4)\) interactúan de manera distinta con los 
 componentes del VEV, lo cual determina las masas de los bosones 
-gauge. Los \(15\) generadores de \(SU(4)\) (Anexo 1) pueden 
+gauge. Los \(15\) generadores de \(SU(4)\) pueden 
 clasificarse como: 
 \(8\) generadores de \(SU(3)_C\) (\(T^a, a = 1,\dots,8\)); \(1\) 
 generador asociado con el \(U(1)_{B-L}\) (\(T^{15}\)); y \(6\) 
@@ -1201,6 +2099,33 @@ generadores que conectan \(SU(3)_C\) con la dirección \(v_x\).
     });
 
 </script>
+
+
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    document.querySelectorAll("a").forEach(function(link) {
+
+        var id = link.href;
+
+        if (sessionStorage.getItem(id)) {
+            link.classList.add("link-visited");
+        }
+
+        link.addEventListener("click", function() {
+            sessionStorage.setItem(id, "1");
+            link.classList.add("link-visited");
+        });
+
+    });
+
+});
+
+</script>
+
+
 
 </body>
 
